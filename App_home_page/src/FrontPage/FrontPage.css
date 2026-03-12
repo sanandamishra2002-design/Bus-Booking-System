@@ -1,0 +1,85 @@
+#name {
+  text-align: center;
+  font-size: 3.5rem;
+  font-weight: 900;
+  color: #2c3e50;
+  margin: 50px 0 20px 0;
+  text-transform: uppercase;
+  letter-spacing: -1px;
+  font-family: 'Arial Black', sans-serif;
+  border-bottom: 4px solid #e67e22;
+  display: table;
+  margin-left: auto;
+  margin-right: auto;
+  padding-bottom: 5px;
+}
+
+#superContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  height: 40vh;
+  background-color: #f4f7f6;
+}
+
+#AdminPortal, #PassengerPortal {
+  width: 300px;
+  height: 150px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  font-weight: bold;
+  font-size: 1.5rem;
+  color: white;
+}
+
+#AdminPortal {
+  background: linear-gradient(135deg, #2c3e50, #4ca1af);
+  box-shadow: 0 10px 20px rgba(44, 62, 80, 0.3);
+}
+
+#PassengerPortal {
+  background: linear-gradient(135deg, #e67e22, #f39c12);
+  box-shadow: 0 10px 20px rgba(230, 126, 34, 0.3);
+}
+
+#AdminPortal:hover, #PassengerPortal:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+#para {
+  padding: 50px 15%;
+  line-height: 1.8;
+  color: #2c3e50;
+  font-size: 1.1rem;
+  text-align: justify;
+  background: linear-gradient(to bottom, #ffffff, #f0f4f8);
+  border-left: 8px solid #4ca1af;
+  border-right: 8px solid #e67e22;
+  margin: 20px 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#customerSupportZone {
+  text-align: center;
+  padding: 30px;
+  background-color: #ffffff;
+  border-top: 1px solid #ddd;
+}
+
+#customerSupportZone p {
+  margin: 5px 0;
+  color: #7f8c8d;
+}
+
+#customerSupportZone p:last-child {
+  font-weight: bold;
+  color: #2c3e50;
+  font-size: 1.2rem;
+  letter-spacing: 1px;
+}

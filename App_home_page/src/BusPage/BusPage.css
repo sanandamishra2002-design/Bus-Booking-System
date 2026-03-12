@@ -1,0 +1,86 @@
+#main {
+    display: grid;
+    /* 'auto-fill' keeps card sizes consistent even with only 1 or 2 cards */
+    grid-template-columns: repeat(auto-fill, minmax(300px, 350px));
+    gap: 25px;
+    padding: 40px;
+    background: #f0f2f5;
+    min-height: 100vh;
+    justify-content: center; /* Centers the grid if there are few cards */
+    font-family: 'Inter', sans-serif;
+}
+
+#busdata {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 20px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    /* Fixed height behavior to ensure n x n symmetry */
+    min-height: 380px; 
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+    border-top: 6px solid #0984e3;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+}
+
+#busdata:nth-child(3n+1) { border-top-color: #0984e3; }
+#busdata:nth-child(3n+2) { border-top-color: #00cec9; }
+#busdata:nth-child(3n+3) { border-top-color: #6c5ce7; }
+
+#busdata:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+}
+
+#busdata h2 {
+    font-size: 1.2rem;
+    color: #2d3436;
+    margin: 0 0 15px 0;
+    font-weight: 800;
+    text-transform: uppercase;
+    text-align: center;
+    border-bottom: 2px solid #f1f2f6;
+    padding-bottom: 10px;
+}
+
+#busdata p {
+    font-size: 14px;
+    margin: 8px 0;
+    color: #636e72;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Label styling inside the P tags */
+#busdata p span {
+    font-weight: 600;
+    color: #b2bec3;
+    text-transform: uppercase;
+    font-size: 11px;
+}
+
+#from, #to {
+    color: #2d3436 !important;
+    font-weight: 700 !important;
+}
+
+#departure, #Arrival {
+    color: #d63031 !important;
+    font-weight: 700 !important;
+}
+
+#BusType {
+    margin-top: auto; /* Pushes the tag to the bottom */
+    background: #dfe6e9;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 700;
+    color: #2d3436;
+    text-align: center;
+    display: block;
+}

@@ -1,0 +1,124 @@
+#mainDiv {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    padding: 0 80px;
+    gap: 60px;
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+}
+
+#fromto {
+    display: flex;
+    flex-direction: column;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(12px);
+    padding: 30px 40px;
+    border-radius: 24px;
+    width: 350px;
+    flex-shrink: 0;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+    position: relative;
+}
+
+#fromto label {
+    font-weight: 700;
+    color: #2c5364;
+    font-size: 12px;
+    margin-bottom: 6px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+#fromto input {
+    padding: 14px 18px;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+    outline: none;
+    margin-bottom: 15px;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+}
+
+#fromto input:focus {
+    border-color: #0984e3;
+    box-shadow: 0 0 0 3px rgba(9, 132, 227, 0.1);
+}
+
+/* THE EXCHANGE BUTTON */
+#exchange {
+    align-self: center;
+    background: #0984e3;
+    border: 3px solid white;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    margin: -10px 0; /* Creates the overlap look between inputs */
+    z-index: 5;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    padding: 0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+#exchange img {
+    width: 20px;
+    height: 20px;
+    /* This makes the icon white even if the source image is dark */
+    filter: brightness(0) invert(1); 
+}
+
+#exchange:hover {
+    background: #00cec9;
+    transform: rotate(180deg);
+}
+
+#exchange:active {
+    transform: scale(0.9) rotate(180deg);
+}
+
+#btn {
+    margin-top: 15px;
+    padding: 16px;
+    border-radius: 12px;
+    border: none;
+    background: #0984e3;
+    color: white;
+    font-weight: 700;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#btn:hover {
+    background: #00cec9;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0, 206, 201, 0.3);
+}
+
+#description {
+    max-width: 600px;
+    color: white;
+    text-align: left;
+}
+
+#description h2 {
+    font-size: 3.5rem;
+    margin: 0 0 20px 0;
+    font-weight: 900;
+    color: #00cec9;
+    line-height: 1.1;
+}
+
+#description p {
+    font-size: 1.15rem;
+    line-height: 1.8;
+    color: rgba(255, 255, 255, 0.85);
+    margin: 0;
+}
